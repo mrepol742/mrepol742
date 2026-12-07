@@ -4,7 +4,7 @@
 </div>
 
 ![https://npm-provenance-badge.netlify.app/badge/mrepol742](https://npm-provenance-badge.netlify.app/badge/mrepol742)
-<img src="https://cdn.pfps.gg/banners/6558-anime-gif.png" />
+<img src="https://media3.giphy.com/media/v1.Y2lkPTA1NzQyMTNjeXBxYW45d3pjMDkwaXJid3JtazJpdXY4Z2FzZWx0dTRic3gxcnl1OCZlcD12MV9naWZzX2dpZklkJmN0PWc/OUfN3DdH1MAWQR2dPr/200.gif" width="9999" />
 
 
 <a href="https://aiskillhub.dev/u/mrepol742">
