@@ -47,7 +47,7 @@ melvin@dev:~$ npx mrepol742
 ```
 
 <!--START_SECTION:header-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-402%20hrs%2013%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-406%20hrs%202%20mins-blue?style=flat)
 
 **I'm an Early 🐤** 
 
@@ -74,41 +74,41 @@ Sunday                   2333 commits        ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-TypeScript               7 hrs 29 mins       ███████████████░░░░░░░░░░   59.00 % 
-Java                     2 hrs 34 mins       █████░░░░░░░░░░░░░░░░░░░░   20.26 % 
-XML                      47 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.28 % 
-Markdown                 47 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.17 % 
-Prisma                   26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.53 % 
+TypeScript               10 hrs 43 mins      ████████████████░░░░░░░░░   63.95 % 
+Java                     2 hrs 34 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.36 % 
+Markdown                 1 hr 8 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   06.81 % 
+XML                      47 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.76 % 
+Prisma                   34 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.39 % 
 
 🔥 Editors: 
-Claude Code              7 hrs 30 mins       ███████████████░░░░░░░░░░   59.11 % 
-Android Studio           3 hrs 28 mins       ███████░░░░░░░░░░░░░░░░░░   27.30 % 
-Zed                      1 hr 43 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.59 % 
+Claude Code              11 hrs 17 mins      █████████████████░░░░░░░░   67.31 % 
+Android Studio           3 hrs 28 mins       █████░░░░░░░░░░░░░░░░░░░░   20.69 % 
+Zed                      2 hrs               ███░░░░░░░░░░░░░░░░░░░░░░   12.00 % 
 
 💻 Operating System: 
-Linux                    12 hrs 42 mins      █████████████████████████   100.00 % 
+Linux                    16 hrs 45 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 7 hrs 33 mins (59.53%)
+⏱ AI Coding Time: 11 hrs 23 mins (67.91%)
 
-✍️ 10,304 lines written by AI, 765 lines written by hand (93.09% AI-written)
+✍️ 22,177 lines written by AI, 807 lines written by hand (96.49% AI-written)
 
-🔤 4,086,281 Input Tokens, 998,949 Output Tokens
+🔤 6,767,171 Input Tokens, 1,594,624 Output Tokens
 
-💵 $132.63 Estimated AI Cost This Week
+💵 $214.96 Estimated AI Cost This Week
 
-🧠 2 AI Sessions, 94 AI Prompts
+🧠 3 AI Sessions, 128 AI Prompts
 
-Opus                     11,047 lines        █████████████████████████   100.00 % 
+Opus                     23,304 lines        █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 93.09% of written lines came from AI
-📄 Detailed Prompter — average 1,037 characters per prompt
-🔁 Iterative Prompter — average 47 prompts per session
-🚀 High AI Trust — 8.79% of changed lines were hand-edited
+🤖 AI-Driven — 96.49% of written lines came from AI
+📄 Detailed Prompter — average 1,043 characters per prompt
+🔁 Iterative Prompter — average 43 prompts per session
+🚀 High AI Trust — 4.53% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
