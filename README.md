@@ -1,50 +1,7 @@
-<div align="left">
-  <img src="https://wakatime.com/badge/user/8ad4afa2-1a56-40d1-a949-4663473915b6.svg" alt="Total time coded since Sep 3 2021" />
-  <img align="right" src="https://komarev.com/ghpvc/?username=mrepol742&label=Profile%20Views&color=4285f4&style=flat" alt="Views" />
-</div>
-
-![https://npm-provenance-badge.netlify.app/badge/mrepol742](https://npm-provenance-badge.netlify.app/badge/mrepol742)
 <img src="https://scontent.fmnl8-6.fna.fbcdn.net/v/t39.30808-6/809730268_1087760816958703_717732949811038977_n.jpg?stp=dst-jpg_tt6&cstp=mx2056x765&ctp=s2056x765&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cc71e4&_nc_eui2=AeHn0vGxT1JY2wGqJjgw7G_1a_lJc1kvO9xr-UlzWS873DpTKtL1lAi6vIyH2dGjChZU7zz47zG-rYyJkHNPVsRw&_nc_ohc=ndZEpnLMKr0Q7kNvwEDm8BT&_nc_oc=AdqROCiBW852EXCqWXGdif_fA9BH3FhBg1NanxbBuemyCswiz_jgnwbkUjk6TDgBgk8&_nc_zt=23&_nc_ht=scontent.fmnl8-6.fna&_nc_gid=oKCrsJb9_FEm68SiP3T2KA&_nc_ss=7b3a8&oh=00_AQWW551Gt81mJjC9lg0WKf7C0YebCWRr4Ybd81YxOj8nJA&oe=6B2E940F" width="9999" />
 
-
-<a href="https://aiskillhub.dev/u/mrepol742">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://app.aiskillhub.dev/cards/mrepol742.svg?theme=dark">
-    <img alt="Melvin Jones Repol on AISkillHub" src="https://app.aiskillhub.dev/cards/mrepol742.svg?theme=light">
-  </picture>
-</a>
-
-
-```bash
-melvin@dev:~$ npx mrepol742
-╭───────────────────── @mrepol742 ─────────────────────╮
-│                                                      │
-│                  Melvin Jones Repol                  │
-│                  Software Engineer                   │
-│                                                      │
-│             Web:  melvinjonesrepol.com               │
-│            Blog:  blog.melvinjonesrepol.com          │
-│           Tools:  tools.melvinjonesrepol.com         │
-│      Shortlinks:  shrtly.melvinjonesrepol.com        │
-│         Designs:  web-designs.melvinjonesrepol.com   │
-│        WakaTime:  wakatime.melvinjonesrepol.com      │
-│                                                      │
-│         Webvium:  webvium.com                        │
-│   Hall of Codes:  hallofcodes.org                    │
-│                                                      │
-│          GitHub:  github.com/mrepol742               │
-│        LinkedIn:  linkedin.com/in/mrepol742          │
-│         YouTube:  youtube.com/@mrepol742             │
-│        Facebook:  facebook.com/mrepol742             │
-│                                                      │
-│         Reviews:  trustpilot.com/melvinjonesrepol    │
-│                                                      │
-│            Card:  npx mrepol742                      │
-│                                                      │
-│       Building dependable software since 2018        │
-│                                                      │
-╰──────────────────────────────────────────────────────╯
-```
+![Total time coded since Sep 3 2021](https://wakatime.com/badge/user/8ad4afa2-1a56-40d1-a949-4663473915b6.svg)
+![Views](https://komarev.com/ghpvc/?username=mrepol742&label=Profile%20Views&color=4285f4&style=flat)
 
 <!--START_SECTION:header-->
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-430%20hrs%2020%20mins-blue?style=flat)
