@@ -74,27 +74,27 @@ Sunday                   2333 commits        ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-TypeScript               8 hrs 54 mins       ████████████░░░░░░░░░░░░░   48.59 % 
-Markdown                 3 hrs 13 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.56 % 
-HTML                     2 hrs               ███░░░░░░░░░░░░░░░░░░░░░░   10.93 % 
-JavaScript               1 hr 4 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   05.85 % 
-Java                     1 hr                █░░░░░░░░░░░░░░░░░░░░░░░░   05.47 % 
+TypeScript               8 hrs 54 mins       ██████████████░░░░░░░░░░░   54.21 % 
+Markdown                 3 hrs 13 mins       █████░░░░░░░░░░░░░░░░░░░░   19.59 % 
+HTML                     1 hr 19 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.06 % 
+JavaScript               1 hr 4 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   06.52 % 
+Java                     37 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.81 % 
 
 🔥 Editors: 
-Claude Code              13 hrs 14 mins      ██████████████████░░░░░░░   72.27 % 
-IntelliJ IDEA            3 hrs 8 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.19 % 
-Zed                      1 hr 55 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.54 % 
+Claude Code              13 hrs 14 mins      ████████████████████░░░░░   80.63 % 
+IntelliJ IDEA            2 hrs 8 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.09 % 
+Zed                      1 hr 1 min          ██░░░░░░░░░░░░░░░░░░░░░░░   06.28 % 
 
 💻 Operating System: 
-Linux                    18 hrs 19 mins      █████████████████████████   100.00 % 
+Linux                    16 hrs 25 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 13 hrs 41 mins (74.76%)
+⏱ AI Coding Time: 13 hrs 41 mins (83.4%)
 
-✍️ 22,047 lines written by AI, 968 lines written by hand (95.79% AI-written)
+✍️ 22,047 lines written by AI, 530 lines written by hand (97.65% AI-written)
 
 🔤 9,125,191 Input Tokens, 1,721,076 Output Tokens
 
@@ -105,10 +105,10 @@ Linux                    18 hrs 19 mins      ███████████�
 Opus                     22,870 lines        █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 95.79% of written lines came from AI
+🤖 AI-Driven — 97.65% of written lines came from AI
 📚 Verbose Prompter — average 1,880 characters per prompt
 🔁 Iterative Prompter — average 22 prompts per session
-🚀 High AI Trust — 4.95% of changed lines were hand-edited
+🚀 High AI Trust — 2.62% of changed lines were hand-edited
 ```
 
 **I Mostly Code in JavaScript** 
