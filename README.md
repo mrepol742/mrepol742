@@ -4,7 +4,7 @@
 ![Views](https://komarev.com/ghpvc/?username=mrepol742&label=Profile%20Views&color=4285f4&style=flat)
 
 <!--START_SECTION:header-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-438%20hrs%2016%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-438%20hrs%2044%20mins-blue?style=flat)
 
 **I'm an Early 🐤** 
 
@@ -31,43 +31,43 @@ Sunday                   2333 commits        ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-TypeScript               10 hrs 25 mins      ███████████████░░░░░░░░░░   61.17 % 
-Markdown                 2 hrs 35 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.24 % 
-HTML                     1 hr 27 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.59 % 
-JavaScript               39 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.89 % 
-YAML                     24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.40 % 
+TypeScript               8 hrs 26 mins       ████████████████░░░░░░░░░   62.27 % 
+HTML                     1 hr 30 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.08 % 
+Markdown                 1 hr 15 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.26 % 
+Java                     38 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.80 % 
+YAML                     24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.02 % 
 
 🔥 Editors: 
-Claude Code              11 hrs 40 mins      █████████████████░░░░░░░░   68.54 % 
-Zed                      3 hrs 12 mins       █████░░░░░░░░░░░░░░░░░░░░   18.88 % 
-IntelliJ IDEA            2 hrs 8 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.58 % 
+Claude Code              8 hrs 4 mins        ███████████████░░░░░░░░░░   59.57 % 
+Zed                      3 hrs 18 mins       ██████░░░░░░░░░░░░░░░░░░░   24.45 % 
+IntelliJ IDEA            2 hrs 9 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.98 % 
 
 💻 Operating System: 
-Linux                    17 hrs 1 min        █████████████████████████   100.00 % 
+Linux                    13 hrs 32 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 12 hrs (70.55%)
+⏱ AI Coding Time: 8 hrs 23 mins (61.94%)
 
-✍️ 9,591 lines written by AI, 346 lines written by hand (96.52% AI-written)
+✍️ 6,109 lines written by AI, 1,756 lines written by hand (77.67% AI-written)
 
-🔤 7,438,862 Input Tokens, 1,200,004 Output Tokens
+🔤 5,319,550 Input Tokens, 880,713 Output Tokens
 
-💵 $172.31 Estimated AI Cost This Week
+💵 $109.43 Estimated AI Cost This Week
 
-🧠 9 AI Sessions, 153 AI Prompts
+🧠 8 AI Sessions, 122 AI Prompts
 
-Opus                     9,396 lines         ███████████████████████░░   92.53 % 
-Fable                    759 lines           ██░░░░░░░░░░░░░░░░░░░░░░░   07.47 % 
+Opus                     5,637 lines         ██████████████████████░░░   88.13 % 
+Fable                    759 lines           ███░░░░░░░░░░░░░░░░░░░░░░   11.87 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 96.52% of written lines came from AI
-📄 Detailed Prompter — average 666 characters per prompt
-🔁 Iterative Prompter — average 17 prompts per session
-🚀 High AI Trust — 13.16% of changed lines were hand-edited
+🤖 AI-Driven — 77.67% of written lines came from AI
+📄 Detailed Prompter — average 649 characters per prompt
+🔁 Iterative Prompter — average 15 prompts per session
+🚀 High AI Trust — 32.57% of changed lines were hand-edited
 ```
 
 **I Mostly Code in JavaScript** 
