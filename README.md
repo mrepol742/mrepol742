@@ -1,4 +1,4 @@
-<img src="https://scontent.fmnl8-6.fna.fbcdn.net/v/t39.30808-6/809730268_1087760816958703_717732949811038977_n.jpg?stp=dst-jpg_tt6&cstp=mx2056x765&ctp=s2056x765&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cc71e4&_nc_eui2=AeHn0vGxT1JY2wGqJjgw7G_1a_lJc1kvO9xr-UlzWS873DpTKtL1lAi6vIyH2dGjChZU7zz47zG-rYyJkHNPVsRw&_nc_ohc=ndZEpnLMKr0Q7kNvwEDm8BT&_nc_oc=AdqROCiBW852EXCqWXGdif_fA9BH3FhBg1NanxbBuemyCswiz_jgnwbkUjk6TDgBgk8&_nc_zt=23&_nc_ht=scontent.fmnl8-6.fna&_nc_gid=oKCrsJb9_FEm68SiP3T2KA&_nc_ss=7b3a8&oh=00_AQWW551Gt81mJjC9lg0WKf7C0YebCWRr4Ybd81YxOj8nJA&oe=6B2E940F" width="9999" />
+<img width="1700" height="460" alt="image" src="https://github.com/user-attachments/assets/6ef3e58f-b0cd-448e-a195-37f73461ef46" />
 
 ![Total time coded since Sep 3 2021](https://wakatime.com/badge/user/8ad4afa2-1a56-40d1-a949-4663473915b6.svg)
 ![Views](https://komarev.com/ghpvc/?username=mrepol742&label=Profile%20Views&color=4285f4&style=flat)
@@ -84,3 +84,25 @@ Astro                    1 repo              ░░░░░░░░░░░�
 
 
 <!--END_SECTION:header-->
+
+**It doesn't make sense until someone made it**
+
+<img width="1191" height="663" alt="image" src="https://github.com/user-attachments/assets/bd782eae-6500-43de-9fe5-e8f32dfddbaa" />
+
+Download at www.webvium.com
+
+
+**AI Agents, widgets all in one platform**
+
+<img width="1080" height="459" alt="image" src="https://github.com/user-attachments/assets/966f2e5e-a0dd-4c57-8603-6446b4529421" />
+
+Try it out www.aiskillhub.dev
+
+
+**Let's buid together**
+
+<img width="1383" height="599" alt="image" src="https://github.com/user-attachments/assets/49481a03-f586-4d2c-9558-1c2c327499a4" />
+
+Join www.hallofcodes.org and help us makes the world a better place.
+
+
