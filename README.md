@@ -9,21 +9,21 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                4559 commits        ██████░░░░░░░░░░░░░░░░░░░   24.17 % 
-🌆 Daytime                5331 commits        ███████░░░░░░░░░░░░░░░░░░   28.27 % 
-🌃 Evening                5863 commits        ████████░░░░░░░░░░░░░░░░░   31.09 % 
+🌞 Morning                4564 commits        ██████░░░░░░░░░░░░░░░░░░░   24.19 % 
+🌆 Daytime                5331 commits        ███████░░░░░░░░░░░░░░░░░░   28.26 % 
+🌃 Evening                5863 commits        ████████░░░░░░░░░░░░░░░░░   31.08 % 
 🌙 Night                  3106 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.47 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
 Monday                   2528 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.40 % 
-Tuesday                  2547 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.51 % 
+Tuesday                  2547 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.50 % 
 Wednesday                3027 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.05 % 
 Thursday                 2699 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.31 % 
-Friday                   2953 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.66 % 
-Saturday                 2772 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.70 % 
-Sunday                   2333 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.37 % 
+Friday                   2953 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.65 % 
+Saturday                 2772 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.69 % 
+Sunday                   2338 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.39 % 
 ```
 
 
@@ -31,27 +31,27 @@ Sunday                   2333 commits        ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-TypeScript               8 hrs 26 mins       ████████████████░░░░░░░░░   62.27 % 
-HTML                     1 hr 30 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.08 % 
-Markdown                 1 hr 15 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.26 % 
-Java                     38 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.80 % 
-YAML                     24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.02 % 
+TypeScript               8 hrs 12 mins       █████████████████░░░░░░░░   67.58 % 
+Markdown                 1 hr 15 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.33 % 
+HTML                     52 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.18 % 
+Java                     27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.75 % 
+YAML                     24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.37 % 
 
 🔥 Editors: 
-Claude Code              8 hrs 4 mins        ███████████████░░░░░░░░░░   59.57 % 
-Zed                      3 hrs 18 mins       ██████░░░░░░░░░░░░░░░░░░░   24.45 % 
-IntelliJ IDEA            2 hrs 9 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.98 % 
+Claude Code              8 hrs 4 mins        █████████████████░░░░░░░░   66.47 % 
+Zed                      2 hrs 57 mins       ██████░░░░░░░░░░░░░░░░░░░   24.30 % 
+IntelliJ IDEA            1 hr 7 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   09.23 % 
 
 💻 Operating System: 
-Linux                    13 hrs 32 mins      █████████████████████████   100.00 % 
+Linux                    12 hrs 8 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 8 hrs 23 mins (61.94%)
+⏱ AI Coding Time: 8 hrs 23 mins (69.11%)
 
-✍️ 6,109 lines written by AI, 1,756 lines written by hand (77.67% AI-written)
+✍️ 6,109 lines written by AI, 1,661 lines written by hand (78.62% AI-written)
 
 🔤 5,319,550 Input Tokens, 880,713 Output Tokens
 
@@ -64,10 +64,10 @@ Fable                    759 lines           ███░░░░░░░░�
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 77.67% of written lines came from AI
+🤖 AI-Driven — 78.62% of written lines came from AI
 📄 Detailed Prompter — average 649 characters per prompt
 🔁 Iterative Prompter — average 15 prompts per session
-🚀 High AI Trust — 32.57% of changed lines were hand-edited
+🚀 High AI Trust — 31.65% of changed lines were hand-edited
 ```
 
 **I Mostly Code in JavaScript** 
