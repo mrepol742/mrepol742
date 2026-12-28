@@ -9,18 +9,18 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                4564 commits        ██████░░░░░░░░░░░░░░░░░░░   24.19 % 
-🌆 Daytime                5331 commits        ███████░░░░░░░░░░░░░░░░░░   28.26 % 
-🌃 Evening                5863 commits        ████████░░░░░░░░░░░░░░░░░   31.08 % 
-🌙 Night                  3106 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.47 % 
+🌞 Morning                4568 commits        ██████░░░░░░░░░░░░░░░░░░░   24.21 % 
+🌆 Daytime                5331 commits        ███████░░░░░░░░░░░░░░░░░░   28.25 % 
+🌃 Evening                5863 commits        ████████░░░░░░░░░░░░░░░░░   31.07 % 
+🌙 Night                  3110 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.48 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   2528 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.40 % 
+Monday                   2536 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.44 % 
 Tuesday                  2547 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.50 % 
-Wednesday                3027 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.05 % 
-Thursday                 2699 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.31 % 
+Wednesday                3027 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.04 % 
+Thursday                 2699 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.30 % 
 Friday                   2953 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.65 % 
 Saturday                 2772 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.69 % 
 Sunday                   2338 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.39 % 
@@ -31,27 +31,28 @@ Sunday                   2338 commits        ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-TypeScript               8 hrs 12 mins       █████████████████░░░░░░░░   67.58 % 
-Markdown                 1 hr 15 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.33 % 
-HTML                     52 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.18 % 
-Java                     27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.75 % 
-YAML                     24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.37 % 
+TypeScript               9 hrs 42 mins       █████████████████░░░░░░░░   67.37 % 
+Markdown                 1 hr 28 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.20 % 
+HTML                     52 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.05 % 
+Java                     31 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.61 % 
+YAML                     24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.84 % 
 
 🔥 Editors: 
-Claude Code              8 hrs 4 mins        █████████████████░░░░░░░░   66.47 % 
-Zed                      2 hrs 57 mins       ██████░░░░░░░░░░░░░░░░░░░   24.30 % 
-IntelliJ IDEA            1 hr 7 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   09.23 % 
+Claude Code              8 hrs 4 mins        ██████████████░░░░░░░░░░░   55.97 % 
+Zed                      5 hrs 3 mins        █████████░░░░░░░░░░░░░░░░   35.12 % 
+IntelliJ IDEA            1 hr 7 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   07.77 % 
+Android Studio           9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.14 % 
 
 💻 Operating System: 
-Linux                    12 hrs 8 mins       █████████████████████████   100.00 % 
+Linux                    14 hrs 25 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 8 hrs 23 mins (69.11%)
+⏱ AI Coding Time: 8 hrs 23 mins (58.19%)
 
-✍️ 6,109 lines written by AI, 1,661 lines written by hand (78.62% AI-written)
+✍️ 6,109 lines written by AI, 1,802 lines written by hand (77.22% AI-written)
 
 🔤 5,319,550 Input Tokens, 880,713 Output Tokens
 
@@ -64,20 +65,20 @@ Fable                    759 lines           ███░░░░░░░░�
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 78.62% of written lines came from AI
+🤖 AI-Driven — 77.22% of written lines came from AI
 📄 Detailed Prompter — average 649 characters per prompt
 🔁 Iterative Prompter — average 15 prompts per session
-🚀 High AI Trust — 31.65% of changed lines were hand-edited
+🚀 High AI Trust — 32.7% of changed lines were hand-edited
 ```
 
-**I Mostly Code in JavaScript** 
+**I Mostly Code in TypeScript** 
 
 ```text
-TypeScript               31 repos            █████░░░░░░░░░░░░░░░░░░░░   19.02 % 
-PHP                      23 repos            ████░░░░░░░░░░░░░░░░░░░░░   14.11 % 
-CSS                      9 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.52 % 
-Python                   7 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.29 % 
-Astro                    1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.61 % 
+TypeScript               32 repos            █████░░░░░░░░░░░░░░░░░░░░   19.28 % 
+PHP                      25 repos            ████░░░░░░░░░░░░░░░░░░░░░   15.06 % 
+CSS                      9 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.42 % 
+Python                   7 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.22 % 
+Astro                    1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.60 % 
 ```
 
 
