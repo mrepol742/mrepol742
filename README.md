@@ -109,7 +109,7 @@ Join www.hallofcodes.org and help us makes the world a better place.
 
 <!--START_SECTION:footer-->
 
-<table width="100%">
+<table>
 <tr>
 <td width="50%" valign="top">
 <a href="https://blog.melvinjonesrepol.com/posts/webvium-vpn-is-now-available-on-uptodown-while-webvium-browser-reaches-1k-downlo"><img src="https://blog.melvinjonesrepol.com/_emdash/api/media/file/01MAWF8CBWENCMA1D9R0EPW1DS.01MAWF8D1BGR7NBYHMNH3VSJQR.png" width="100%" alt="Webvium VPN Is Now Available on Uptodown, While Webvium Browser Reaches 1K+ Downloads"/></a><br/>

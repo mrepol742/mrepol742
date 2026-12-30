@@ -34,4 +34,4 @@ jobs:
       - name: Run application
         env:
           BEARER_TOKEN: ${{ secrets.BEARER_TOKEN }}
-        run: java -jar target/*.jar --bearer "$BEARER_TOKEN"
+        run: java -jar target/*-jar-with-dependencies.jar --bearer "$BEARER_TOKEN"
