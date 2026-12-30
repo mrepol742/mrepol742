@@ -76,7 +76,7 @@ public class App {
     static void updateReadme(JSONArray posts) throws IOException {
         StringBuilder html = new StringBuilder("<table>\n");
 
-        for (int i = 0; i < posts.length(); i++) {
+        for (int i = 0; i < 8; i++) {
             if (i % 2 == 0) html.append("<tr>\n");
 
             JSONObject data = posts.getJSONObject(i).getJSONObject("data");
