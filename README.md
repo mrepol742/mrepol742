@@ -1,4 +1,4 @@
-<img width="1700" height="460" alt="image" src="https://github.com/user-attachments/assets/6ef3e58f-b0cd-448e-a195-37f73461ef46" />
+<img width="1700" height="460" alt="image" src="me-header.svg" />
 
 ![Total time coded since Sep 3 2021](https://wakatime.com/badge/user/8ad4afa2-1a56-40d1-a949-4663473915b6.svg)
 ![Views](https://komarev.com/ghpvc/?username=mrepol742&label=Profile%20Views&color=4285f4&style=flat)
@@ -105,5 +105,3 @@ Try it out www.aiskillhub.dev
 <img width="1383" height="599" alt="image" src="https://github.com/user-attachments/assets/49481a03-f586-4d2c-9558-1c2c327499a4" />
 
 Join www.hallofcodes.org and help us makes the world a better place.
-
-
