@@ -31,44 +31,44 @@ Sunday                   2338 commits        ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-TypeScript               9 hrs 42 mins       █████████████████░░░░░░░░   66.86 % 
-HTML                     52 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.00 % 
-Markdown                 47 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.41 % 
-Java                     36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.16 % 
-JSON                     25 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.91 % 
+TypeScript               9 hrs 26 mins       █████████████████░░░░░░░░   69.56 % 
+Markdown                 55 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.80 % 
+Java                     40 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.93 % 
+YAML                     24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.95 % 
+Astro                    22 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.75 % 
 
 🔥 Editors: 
-Zed                      7 hrs 27 mins       █████████████░░░░░░░░░░░░   51.37 % 
-Claude Code              5 hrs 26 mins       █████████░░░░░░░░░░░░░░░░   37.46 % 
-IntelliJ IDEA            1 hr 7 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   07.71 % 
-Android Studio           30 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.46 % 
+Zed                      7 hrs 31 mins       ██████████████░░░░░░░░░░░   55.48 % 
+Claude Code              5 hrs 20 mins       ██████████░░░░░░░░░░░░░░░   39.33 % 
+Android Studio           30 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.70 % 
+IntelliJ IDEA            12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.48 % 
 
 💻 Operating System: 
-Linux                    14 hrs 31 mins      █████████████████████████   100.00 % 
+Linux                    13 hrs 33 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 5 hrs 31 mins (38.0%)
+⏱ AI Coding Time: 5 hrs 24 mins (39.9%)
 
-✍️ 3,235 lines written by AI, 2,472 lines written by hand (56.68% AI-written)
+✍️ 2,827 lines written by AI, 2,943 lines written by hand (48.99% AI-written)
 
-🔤 3,789,338 Input Tokens, 612,543 Output Tokens
+🔤 3,753,810 Input Tokens, 595,931 Output Tokens
 
-💵 $71.12 Estimated AI Cost This Week
+💵 $70.53 Estimated AI Cost This Week
 
-🧠 7 AI Sessions, 85 AI Prompts
+🧠 6 AI Sessions, 82 AI Prompts
 
-Opus                     2,596 lines         ███████████████████░░░░░░   77.38 % 
-Fable                    759 lines           ██████░░░░░░░░░░░░░░░░░░░   22.62 % 
+Opus                     2,188 lines         ███████████████████░░░░░░   74.24 % 
+Fable                    759 lines           ██████░░░░░░░░░░░░░░░░░░░   25.76 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-⚖️ Balanced with AI — 56.68% of written lines came from AI
-📄 Detailed Prompter — average 857 characters per prompt
-🔁 Iterative Prompter — average 12 prompts per session
-🔍 Hands-On Reviewer — 53.96% of changed lines were hand-edited
+⚖️ Balanced with AI — 48.99% of written lines came from AI
+📄 Detailed Prompter — average 882 characters per prompt
+🔁 Iterative Prompter — average 14 prompts per session
+🔍 Hands-On Reviewer — 52.99% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
