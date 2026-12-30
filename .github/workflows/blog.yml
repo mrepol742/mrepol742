@@ -1,0 +1,33 @@
+name: Fetch Blog API
+
+on:
+  schedule:
+    # 6 AM and 6 PM Philippine time (UTC+8)
+    - cron: "0 10,22 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: zulu
+          java-version: "21"
+          cache: maven
+
+      - name: Build Maven project
+        run: mvn clean package -DskipTests
+
+      - name: Run application
+        env:
+          BEARER_TOKEN: ${{ secrets.BEARER_TOKEN }}
+        run: java -jar target/*.jar --bearer "$BEARER_TOKEN"
