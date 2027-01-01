@@ -4,26 +4,26 @@
 ![Views](https://komarev.com/ghpvc/?username=mrepol742&label=Profile%20Views&color=4285f4&style=flat)
 
 <!--START_SECTION:header-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-438%20hrs%2044%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-439%20hrs%2026%20mins-blue?style=flat)
 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                4568 commits        ██████░░░░░░░░░░░░░░░░░░░   24.20 % 
-🌆 Daytime                5331 commits        ███████░░░░░░░░░░░░░░░░░░   28.24 % 
-🌃 Evening                5863 commits        ████████░░░░░░░░░░░░░░░░░   31.06 % 
-🌙 Night                  3113 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.49 % 
+🌞 Morning                4551 commits        ██████░░░░░░░░░░░░░░░░░░░   24.14 % 
+🌆 Daytime                5328 commits        ███████░░░░░░░░░░░░░░░░░░   28.27 % 
+🌃 Evening                5864 commits        ████████░░░░░░░░░░░░░░░░░   31.11 % 
+🌙 Night                  3107 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.48 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   2536 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.44 % 
-Tuesday                  2549 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.50 % 
-Wednesday                3027 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.04 % 
-Thursday                 2700 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.30 % 
-Friday                   2953 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.65 % 
-Saturday                 2772 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.69 % 
-Sunday                   2338 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.39 % 
+Monday                   2530 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.42 % 
+Tuesday                  2544 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.50 % 
+Wednesday                3027 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.06 % 
+Thursday                 2699 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.32 % 
+Friday                   2951 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.66 % 
+Saturday                 2768 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.68 % 
+Sunday                   2331 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.37 % 
 ```
 
 
@@ -31,52 +31,52 @@ Sunday                   2338 commits        ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-TypeScript               5 hrs 42 mins       ██████████████░░░░░░░░░░░   57.83 % 
-Java                     1 hr 12 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.29 % 
-Markdown                 52 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.89 % 
-JSON                     26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.48 % 
-Astro                    22 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.78 % 
+TypeScript               6 hrs 6 mins        ████████████░░░░░░░░░░░░░   48.20 % 
+Java                     2 hrs 25 mins       █████░░░░░░░░░░░░░░░░░░░░   19.08 % 
+JSON                     1 hr 5 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.63 % 
+Markdown                 55 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.30 % 
+Astro                    25 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.39 % 
 
 🔥 Editors: 
-Zed                      7 hrs 47 mins       ████████████████████░░░░░   78.97 % 
-Claude Code              1 hr 22 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.89 % 
-Android Studio           30 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.09 % 
-IntelliJ IDEA            12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.04 % 
+Zed                      10 hrs 48 mins      █████████████████████░░░░   85.27 % 
+Claude Code              1 hr 9 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   09.18 % 
+Android Studio           30 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.96 % 
+IntelliJ IDEA            12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.59 % 
 
 💻 Operating System: 
-Linux                    9 hrs 51 mins       █████████████████████████   100.00 % 
+Linux                    12 hrs 40 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 22 mins (13.94%)
+⏱ AI Coding Time: 1 hr 10 mins (9.21%)
 
-✍️ 600 lines written by AI, 3,018 lines written by hand (16.58% AI-written)
+✍️ 861 lines written by AI, 4,536 lines written by hand (15.95% AI-written)
 
-🔤 1,074,668 Input Tokens, 179,982 Output Tokens
+🔤 931,932 Input Tokens, 148,966 Output Tokens
 
-💵 $12.68 Estimated AI Cost This Week
+💵 $7.06 Estimated AI Cost This Week
 
-🧠 4 AI Sessions, 33 AI Prompts
+🧠 2 AI Sessions, 17 AI Prompts
 
-Opus                     682 lines           █████████████████████████   100.00 % 
+Opus                     873 lines           █████████████████████████   100.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 16.58% of written lines came from AI
-📄 Detailed Prompter — average 743 characters per prompt
+🧑‍💻 Mostly Hands-On — 15.95% of written lines came from AI
+📄 Detailed Prompter — average 1,234 characters per prompt
 🔁 Iterative Prompter — average 8 prompts per session
-🔍 Hands-On Reviewer — 83.29% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 85.35% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
 
 ```text
-TypeScript               32 repos            █████░░░░░░░░░░░░░░░░░░░░   19.16 % 
-Java                     27 repos            ████░░░░░░░░░░░░░░░░░░░░░   16.17 % 
-PHP                      25 repos            ████░░░░░░░░░░░░░░░░░░░░░   14.97 % 
-CSS                      9 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.39 % 
+TypeScript               34 repos            █████░░░░░░░░░░░░░░░░░░░░   20.24 % 
+Java                     27 repos            ████░░░░░░░░░░░░░░░░░░░░░   16.07 % 
+PHP                      25 repos            ████░░░░░░░░░░░░░░░░░░░░░   14.88 % 
+CSS                      9 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.36 % 
 Astro                    1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.60 % 
 ```
 
